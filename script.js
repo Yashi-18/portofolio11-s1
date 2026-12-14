@@ -109,7 +109,7 @@ const projects = [
     bg: "#29333b",
     color: "#c8e9f5",
     url: "",
-    thumbnail: "",
+    thumbnail: "https://drive.google.com/file/d/1MpOoyqIFLJJZ25XOLYoS7-zyvIkif0tt/view?usp=drivesdk",
   },
 ];
 
