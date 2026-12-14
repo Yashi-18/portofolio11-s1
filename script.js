@@ -109,7 +109,8 @@ const projects = [
     bg: "#29333b",
     color: "#c8e9f5",
     url: "",
-    thumbnail: "https://drive.google.com/file/d/1MpOoyqIFLJJZ25XOLYoS7-zyvIkif0tt/view?usp=drivesdk",
+    thumbnail:
+      "https://drive.google.com/file/d/1MpOoyqIFLJJZ25XOLYoS7-zyvIkif0tt/view?usp=drivesdk",
   },
 ];
 
@@ -661,7 +662,7 @@ measureArchive();
 requestAnimationFrame(animateArchive);
 
 // Email button — change this to your real email address.
-const emailAddress = "hello@yashi.dev";
+const emailAddress = "siyashidyzaa04@gmail.com";
 document.getElementById("emailButton").addEventListener("click", async () => {
   const label = document.getElementById("emailAddress");
   try {
@@ -706,4 +707,160 @@ document.addEventListener("keydown", (event) => {
     if (event.key === "ArrowLeft")
       document.getElementById("lightboxPrev").click();
   }
+});
+
+/* =========================================
+   YASHI® CONTACT EXPERIENCE
+========================================= */
+
+// CHANGE THIS TO YOUR REAL EMAIL
+const MY_EMAIL = "siyashidyzaa04@gmail.com";
+
+// Elements
+const contactModal = document.getElementById("contactModal");
+const contactForm = document.getElementById("contactForm");
+const emailButton = document.querySelector('[data-contact="email"]');
+const closeContactButton = document.getElementById("contactModalClose");
+const copyEmailButton = document.getElementById("copyEmailButton");
+const copyEmailLabel = document.getElementById("copyEmailLabel");
+const contactToast = document.getElementById("contactToast");
+const contactEmailText = document.getElementById("contactEmailText");
+
+let previousContactFocus = null;
+let toastTimer;
+
+// Display email
+if (contactEmailText) {
+  contactEmailText.textContent = MY_EMAIL;
+}
+
+// Open modal
+function openContactModal() {
+  if (!contactModal) return;
+
+  previousContactFocus = document.activeElement;
+
+  contactModal.classList.add("active");
+  contactModal.setAttribute("aria-hidden", "false");
+
+  document.body.style.overflow = "hidden";
+
+  setTimeout(() => {
+    document.getElementById("contactName")?.focus();
+  }, 200);
+}
+
+// Close modal
+function closeContactModal() {
+  if (!contactModal) return;
+
+  contactModal.classList.remove("active");
+  contactModal.setAttribute("aria-hidden", "true");
+
+  document.body.style.overflow = "";
+
+  previousContactFocus?.focus();
+}
+
+// Email card
+emailButton?.addEventListener("click", function (event) {
+  event.preventDefault();
+  openContactModal();
+});
+
+// Close buttons
+closeContactButton?.addEventListener("click", closeContactModal);
+
+contactModal?.querySelectorAll("[data-contact-close]").forEach((element) => {
+  element.addEventListener("click", closeContactModal);
+});
+
+// Escape key
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" && contactModal?.classList.contains("active")) {
+    closeContactModal();
+  }
+});
+
+// Copy email
+copyEmailButton?.addEventListener("click", async function () {
+  try {
+    await navigator.clipboard.writeText(MY_EMAIL);
+
+    copyEmailLabel.textContent = "COPIED! ✓";
+    contactToast?.classList.add("show");
+
+    clearTimeout(toastTimer);
+
+    toastTimer = setTimeout(() => {
+      copyEmailLabel.textContent = "COPY EMAIL";
+      contactToast?.classList.remove("show");
+    }, 2500);
+  } catch (error) {
+    // Fallback for browsers without Clipboard API
+    const temporaryInput = document.createElement("textarea");
+
+    temporaryInput.value = MY_EMAIL;
+    temporaryInput.style.position = "fixed";
+    temporaryInput.style.opacity = "0";
+
+    document.body.appendChild(temporaryInput);
+    temporaryInput.select();
+
+    const copied = document.execCommand("copy");
+    temporaryInput.remove();
+
+    if (copied) {
+      copyEmailLabel.textContent = "COPIED! ✓";
+      contactToast?.classList.add("show");
+
+      clearTimeout(toastTimer);
+
+      toastTimer = setTimeout(() => {
+        copyEmailLabel.textContent = "COPY EMAIL";
+        contactToast?.classList.remove("show");
+      }, 2500);
+    } else {
+      alert("Please copy this email manually: " + MY_EMAIL);
+    }
+  }
+});
+
+// Prepare email from contact form
+contactForm?.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const name = document.getElementById("contactName").value.trim();
+  const senderEmail = document
+    .getElementById("contactSenderEmail")
+    .value.trim();
+  const subject = document.getElementById("contactSubject").value;
+  const message = document.getElementById("contactMessage").value.trim();
+
+  if (!name || !senderEmail || !subject || !message) {
+    alert("Please complete all fields first.");
+    return;
+  }
+
+  const emailSubject = encodeURIComponent(subject + " — From " + name);
+
+  const emailBody = encodeURIComponent(
+    "Hi Yashi!\n\n" +
+      message +
+      "\n\n---\n" +
+      "Name: " +
+      name +
+      "\n" +
+      "Email: " +
+      senderEmail +
+      "\n\n" +
+      "Sent through your portfolio.",
+  );
+
+  const mailtoLink = `mailto:${MY_EMAIL}?subject=${emailSubject}&body=${emailBody}`;
+
+  // Open the visitor's default email application
+  window.location.href = mailtoLink;
+
+  closeContactModal();
 });
