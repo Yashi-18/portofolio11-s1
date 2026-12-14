@@ -108,9 +108,8 @@ const projects = [
     word: "VLOG 08",
     bg: "#29333b",
     color: "#c8e9f5",
-    url: "",
-    thumbnail:
-      "https://drive.google.com/file/d/1MpOoyqIFLJJZ25XOLYoS7-zyvIkif0tt/view?usp=drivesdk",
+    url: "https://drive.google.com/file/d/1MpOoyqIFLJJZ25XOLYoS7-zyvIkif0tt/view?usp=drivesdk",
+    thumbnail: "",
   },
 ];
 
@@ -660,28 +659,6 @@ archiveTrack.querySelectorAll("img").forEach((img) => {
 
 measureArchive();
 requestAnimationFrame(animateArchive);
-
-// Email button — change this to your real email address.
-const emailAddress = "siyashidyzaa04@gmail.com";
-document.getElementById("emailButton").addEventListener("click", async () => {
-  const label = document.getElementById("emailAddress");
-  try {
-    await navigator.clipboard.writeText(emailAddress);
-    label.textContent = "EMAIL COPIED ✓";
-  } catch (error) {
-    label.textContent = emailAddress;
-  }
-});
-
-// Replace placeholder social links with your own profile URLs in index.html.
-document.querySelectorAll(".social-link").forEach((link) =>
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    alert(
-      "Add your " + link.dataset.social + " profile URL in index.html first.",
-    );
-  }),
-);
 
 // Magnetic buttons on desktop
 document.querySelectorAll(".magnetic").forEach((element) => {
