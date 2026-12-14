@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a08">
+  <meta name="description" content="Yashi — personal digital playground, selected work and experiments.">
+  <title>YASHI® — Digital Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="preloader" id="preloader">
+    <div class="pre-top"><span>YASHI® / DIGITAL PLAYGROUND</span><span>INDEPENDENT PORTFOLIO</span></div>
+    <div class="pre-center">
+      <div class="pre-logo">Y<span>.</span></div>
+      <div class="pre-word">LOADING<br>EXPERIENCE<span>...</span></div>
+    </div>
+    <div class="pre-bottom"><span>PLEASE WAIT A MOMENT</span><strong id="prePercent">00%</strong></div>
+    <div class="pre-track"><i id="preBar"></i></div>
+  </div>
+
+  <div class="cursor" id="cursor"><span>VIEW</span></div>
+  <div class="page-noise"></div>
+  <div class="scroll-line"><i id="scrollLine"></i></div>
+
+  <header class="header" id="header">
+    <a class="wordmark" href="#home">YASHI<span>®</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">ABOUT <sup>01</sup></a>
+      <a href="#expertise">EXPERTISE <sup>02</sup></a>
+      <a href="#work">WORK <sup>03</sup></a>
+      <a href="#journal">JOURNAL <sup>04</sup></a>
+    </nav>
+    <a class="header-cta" href="#contact">LET'S TALK <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-meta"><span>STUDENT / CREATIVE DEVELOPER IN PROGRESS</span><span>BASED IN INDONESIA ·
+          GMT+7</span></div>
+      <div class="hero-title-wrap">
+        <p class="hero-kicker reveal">WELCOME TO MY DIGITAL SPACE <b>✳</b></p>
+        <h1 class="hero-title" aria-label="Rezad Dzaky Asshidiqie">
+          <span class="hero-line" data-parallax="0.08">REZAD</span>
+          <span class="hero-line hero-outline" data-parallax="0.13">DZAK<span class="name-accent">Y</span></span>
+          <span class="hero-line hero-last" data-parallax="0.06"><span class="name-accent">ASSHI</span>DIQIE<span
+              class="yellow-dot">.</span></span>
+        </h1>
+        <div class="hero-bottom">
+          <p class="hero-intro reveal">I'm Yashi — a curious mind exploring code, design, and the little details that
+            make digital things feel alive.</p>
+          <a class="circle-link magnetic" href="#work"><span>DISCOVER<br>MY WORK</span><b>↘</b></a>
+          <div class="hero-side-note">SCROLL TO<br>EXPLORE <span>↓</span></div>
+        </div>
+      </div>
+      <div class="hero-orb" aria-hidden="true">
+        <div class="orb-core"></div><span>CREATIVE<br>ENERGY</span>
+      </div>
+      <div class="hero-index"><span>PORTFOLIO / 2026</span><span>001 — 009</span></div>
+    </section>
+
+    <div class="ticker">
+      <div class="ticker-track"><span>THINK DIFFERENT <b>✳</b> BUILD WITH PURPOSE <b>✳</b> STAY CURIOUS <b>✳</b> MAKE IT
+          MATTER <b>✳</b> THINK DIFFERENT <b>✳</b> BUILD WITH PURPOSE <b>✳</b> STAY CURIOUS <b>✳</b> MAKE IT MATTER
+          <b>✳</b></span></div>
+    </div>
+
+    <section class="about section-pad" id="about">
+      <div class="section-top"><span>01 / THE PERSON</span><span>A LITTLE INTRODUCTION</span></div>
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="about-photo-frame">
+            <div class="about-photo">
+              <img src="assets/images/profil.jpg" alt="Portrait of Yashi"
+                onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'">
+              <div class="photo-fallback"><span>THE<br>PERSON<br>BEHIND<br>THE PIXELS.</span><small>ADD YOUR
+                  PORTRAIT</small></div>
+            </div>
+            <div class="photo-frame-corner"></div>d
+            <span class="photo-index">FIG. 001 <i>—</i> YASHI</span>
+            <span class="photo-side-label">A WORK IN PROGRESS · ALWAYS</span>
+          </div>
+          <div class="about-visual-note"><span>✳</span>
+            <p>CURIOUS BY NATURE.<br>CREATIVE BY PRACTICE.</p><b>Y®</b>
+          </div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="profile-identity">
+            <span class="profile-fullname">REZAD DZAKY ASSHIDIQIE</span>
+            <span class="profile-alias"><i>Y.</i> KNOWN AS YASHI</span>
+          </div>
+          <div class="about-heading"><span class="eyebrow">NOT JUST A NAME ON A SCREEN.</span>
+            <h2>Curiosity<br>is my <em>engine.</em></h2>
+            <div class="scribble">always in progress ↗</div>
+          </div>
+          <p class="big-copy">I like understanding how things work — then finding ways to make them more interesting.
+          </p>
+          <p>I'm a student learning to build for the web. From writing my first lines of HTML to experimenting with
+            JavaScript and interface design, every project gives me something new to explore.</p>
+          <p>This portfolio is a growing archive of that process: the things I create, the ideas I test, and the moments
+            I want to remember.</p>
+          <a class="under-link" href="#journey">MORE ABOUT MY JOURNEY <span>↗</span></a>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div><strong>03</strong><small>CORE WEB LANGUAGES</small></div>
+        <div><strong>∞</strong><small>IDEAS TO EXPLORE</small></div>
+        <div><strong>2026</strong><small>STILL IN PROGRESS</small></div>
+        <p>SMALL STEPS. BIG CURIOSITY.</p>
+      </div>
+    </section>
+
+    <section class="expertise section-pad" id="expertise">
+      <div class="section-top"><span>02 / WHAT I EXPLORE</span><span>TOOLS FOR THE CURIOUS</span></div>
+      <div class="expertise-intro">
+        <h2 class="reveal">Learning.<br><em>Making.</em><br>Repeating.</h2>
+        <p class="reveal">A collection of disciplines I'm exploring right now. Not a list of claims — a snapshot of what
+          I'm practicing.</p>
+      </div>
+      <div class="expertise-list">
+        <article class="expertise-item" data-index="01">
+          <div class="exp-number">01</div>
+          <div class="exp-title">
+            <h3>Web Development</h3>
+            <p>Turning structure and logic into interactive experiences.</p>
+          </div>
+          <div class="exp-tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>REACT</span></div>
+          <div class="exp-plus">↗</div>
+        </article>
+        <article class="expertise-item" data-index="02">
+          <div class="exp-number">02</div>
+          <div class="exp-title">
+            <h3>Visual & UI Design</h3>
+            <p>Exploring layout, typography, and visual storytelling.</p>
+          </div>
+          <div class="exp-tags"><span>LAYOUT</span><span>UI</span><span>DESIGN SYSTEM</span></div>
+          <div class="exp-plus">↗</div>
+        </article>
+        <article class="expertise-item" data-index="03">
+          <div class="exp-number">03</div>
+          <div class="exp-title">
+            <h3>Programming</h3>
+            <p>Building problem-solving habits one concept at a time.</p>
+          </div>
+          <div class="exp-tags"><span>PYTHON</span><span>DJANGO</span><span>LOGIC</span></div>
+          <div class="exp-plus">↗</div>
+        </article>
+        <article class="expertise-item" data-index="04">
+          <div class="exp-number">04</div>
+          <div class="exp-title">
+            <h3>Creative Experiments</h3>
+            <p>Testing ideas through motion, content, and small prototypes.</p>
+          </div>
+          <div class="exp-tags"><span>MOTION</span><span>STORY</span><span>EXPERIMENTS</span></div>
+          <div class="exp-plus">↗</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-top"><span>03 / SELECTED WORK</span><span>IDEAS MADE TANGIBLE</span></div>
+      <div class="work-heading">
+        <h2 class="reveal">A few things<br>I've <em>built.</em></h2>
+        <p class="reveal">Small projects, experiments, and ideas that made it out of my notebook.</p>
+      </div>
+      <div class="work-filters">
+        <span>FILTER BY / <b id="workCount">01 PROJECT</b></span>
+
+        <div>
+          <button class="filter active" data-filter="it">IT</button>
+          <button class="filter" data-filter="english">ENGLISH</button>
+        </div>
+      </div>
+
+      <div class="work-grid" id="workGrid"></div>
+      <div class="work-end"><span>THE ARCHIVE IS ALWAYS GROWING.</span><a href="#contact">HAVE AN IDEA? <b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="scroll-story" id="journey">
+      <div class="story-sticky">
+        <div class="story-label">04 / THE PROCESS</div>
+        <div class="story-counter"><span id="storyCurrent">01</span><i>/</i>03</div>
+        <div class="story-big" id="storyBig">START<br><em>SOMEWHERE.</em></div>
+        <div class="story-progress"><i id="storyProgress"></i></div>
+      </div>
+      <div class="story-steps">
+        <article class="story-step active" data-story="0"><span>01 — THE BEGINNING</span>
+          <h3>Start somewhere.</h3>
+          <p>Every skill begins with a first attempt. Mine started with curiosity about how websites are made — and the
+            decision to try building one myself.</p><b>THE FIRST LINE OF CODE.</b>
+        </article>
+        <article class="story-step" data-story="1"><span>02 — THE PRACTICE</span>
+          <h3>Make, break, learn.</h3>
+          <p>Projects became a way to turn lessons into something real. I test ideas, make mistakes, fix things, and
+            slowly understand more than before.</p><b>PROGRESS IS A PRACTICE.</b>
+        </article>
+        <article class="story-step" data-story="2"><span>03 — WHAT'S NEXT</span>
+          <h3>Keep exploring.</h3>
+          <p>There is always another tool, technique, or perspective to discover. The goal isn't to know everything —
+            it's to stay willing to learn.</p><b>MORE TO COME.</b>
+        </article>
+      </div>
+    </section>
+
+    
+<!-- PHOTO ARCHIVE -->
+<section class="journal section-pad" id="journal">
+  <div class="section-top">
+    <span>05 / PHOTO ARCHIVE</span>
+    <span>FRAMES & FRAGMENTS</span>
+  </div>
+
+  <div class="archive-intro">
+    <div class="archive-title reveal">
+      <span>Y® / PERSONAL COLLECTION — VOL. 01</span>
+      <h2>A life in<br><em>frames.</em></h2>
+    </div>
+
+    <div class="archive-note reveal">
+      <div class="archive-total">
+        <strong>04</strong>
+        <i>SELECTED<br>FRAMES</i>
+      </div>
+      <p>Little pieces of the journey — people, places, ideas, and moments worth keeping.</p>
+      <span>SCROLL TO EXPLORE ↓</span>
+    </div>
+  </div>
+
+  <div class="archive-motion">
+    <div class="archive-motion-top">
+      <span>MOVE THROUGH THE MOMENTS</span>
+      <span><i class="motion-dot"></i> AUTO SCROLL / DRAG TO EXPLORE</span>
+    </div>
+
+    <div class="archive-viewport" id="archiveMarquee">
+      <div class="archive-track" id="archiveTrack">
+
+        <button class="archive-card card-devfest" data-photo="0" aria-label="Open DevFest photo">
+          <span class="archive-image">
+            <img src="assets/images/devfest.jpg" alt="DevFest Jogjakarta" loading="lazy">
+          </span>
+          <span class="archive-index">01 <i>/ 04</i></span>
+          <span class="archive-meta">
+            <small>JOGJAKARTA · 2026</small>
+            <strong>DevFest<br>Jogjakarta.</strong>
+            <b>↗</b>
+          </span>
+          <span class="archive-stamp">EVENT<br>DIARY</span>
+        </button>
+
+        <button class="archive-card card-social" data-photo="1" aria-label="Open community photo">
+          <span class="archive-image">
+            <img src="assets/images/sosial.jpg" alt="Community moment" loading="lazy">
+          </span>
+          <span class="archive-index">02 <i>/ 04</i></span>
+          <span class="archive-meta">
+            <small>SHARED MOMENTS</small>
+            <strong>Better,<br>together.</strong>
+            <b>↗</b>
+          </span>
+          <span class="archive-stamp">PEOPLE<br>FIRST</span>
+        </button>
+
+        <button class="archive-card card-studyflow" data-photo="2" aria-label="Open StudyFlow photo">
+          <span class="archive-image">
+            <img src="assets/images/studyflow.png" alt="StudyFlow project" loading="lazy">
+          </span>
+          <span class="archive-index">03 <i>/ 04</i></span>
+          <span class="archive-meta">
+            <small>AN IDEA TAKING SHAPE</small>
+            <strong>Built with<br>curiosity.</strong>
+            <b>↗</b>
+          </span>
+          <span class="archive-stamp">MAKING<br>THINGS</span>
+        </button>
+
+        <button class="archive-card card-certificate" data-photo="3" aria-label="Open certificate photo">
+          <span class="archive-image">
+            <img src="assets/images/mahir.png" alt="Web Development certificate" loading="lazy">
+          </span>
+          <span class="archive-index">04 <i>/ 04</i></span>
+          <span class="archive-meta">
+            <small>MAHIR.DEV ACADEMY · 2026</small>
+            <strong>One more step<br>forward.</strong>
+            <b>↗</b>
+          </span>
+          <span class="archive-stamp">LEARNING<br>LOG / 2026</span>
+        </button>
+
+      </div>
+    </div>
+
+    <div class="archive-motion-bottom">
+      <span>YASHI® — PERSONAL VISUAL ARCHIVE</span>
+      <div class="archive-progress">
+        <i id="archiveProgress"></i>
+      </div>
+      <span><b id="archiveFrame">01</b> — 04 <em>DRAG / SCROLL</em></span>
+    </div>
+  </div>
+
+  <div class="gallery-foot">
+    <span>YASHI® — PERSONAL VISUAL ARCHIVE / 2026</span>
+    <span>FOUR MOMENTS / ONE CONTINUOUS JOURNEY ↗</span>
+  </div>
+</section>
+
+
+    <section class="contact" id="contact">
+      <div class="contact-bg-type">HELLO!</div>
+      <div class="section-top"><span>06 / START A CONVERSATION</span><span>THE NEXT THING STARTS HERE</span></div>
+      <div class="contact-content">
+        <h2 class="reveal">Got an idea?<br><em>Let's talk.</em></h2>
+        <div class="contact-side reveal">
+          <p>Have a question, a project idea, or just want to connect? I'd be glad to hear from you.</p><button
+            id="emailButton" class="email-button">SAY HELLO <span>↗</span></button><small
+            id="emailAddress">hello@yashi.dev</small>
+        </div>
+      </div>
+      <div class="contact-bottom"><span><i></i> OPEN TO LEARNING & COLLABORATION</span><span>MADE WITH CURIOSITY.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a href="#home" class="footer-logo">YASHI<span>®</span></a>
+      <p>A personal digital playground.<br>Built to learn, made to explore.</p><a class="back-top" href="#home">BACK TO
+        TOP ↑</a>
+    </div>
+    <div class="footer-links">
+      <div><small>EXPLORE</small><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected
+          Work</a><a href="#journal">Photo Archive</a></div>
+      <div><small>CONNECT</small><a href="#" data-social="GitHub" class="social-link">GitHub ↗</a><a href="#"
+          data-social="Instagram" class="social-link">Instagram ↗</a><a href="#" data-social="LinkedIn"
+          class="social-link">LinkedIn ↗</a></div>
+      <div class="footer-note"><small>ONE LAST THING</small>
+        <p>Stay curious.<br>Keep making.<br>Be kind.</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 YASHI®</span><span>DESIGNED & BUILT WITH HTML, CSS &
+        JS</span><span>INDONESIA / GMT+7</span></div>
+  </footer>
+
+  <div class="project-modal" id="projectModal">
+    <div class="modal-shade" data-close></div>
+    <div class="modal-content"><button class="modal-x" data-close>×</button><small id="modalIndex">PROJECT / 01</small>
+      <h3 id="modalTitle">Project title</h3>
+      <p id="modalDescription"></p>
+      <div class="modal-tools"><span>BUILT WITH</span><b id="modalTools"></b></div>
+      <div class="modal-foot">A PERSONAL EXPERIMENT — ALWAYS LEARNING.</div>
+      <a id="modalLink" class="modal-project-link" href="#" target="_blank" rel="noopener noreferrer">
+        VISIT PROJECT <span>↗</span>
+      </a>
+    </div>
+  </div>
+  <div class="lightbox" id="lightbox"><button class="lightbox-x" id="lightboxClose">×</button><button
+      class="lightbox-prev" id="lightboxPrev">←</button>
+    <figure><img id="lightboxImage" alt="Expanded photograph">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure><button class="lightbox-next" id="lightboxNext">→</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
